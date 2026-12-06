@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://i.ibb.co/N6tTm6X4/logo.png" width="160" alt="AnimeOn Desktop">
+  <img src="https://i.ibb.co/HLyGJ7RQ/icon-festive.png" width="160" alt="AnimeOn Desktop">
 </p>
 <h1 align="center">AnimeOn Desktop</h1>
 <p align="center">Неофициальный десктоп-клиент для <a href="https://animeon.cc">AnimeOn</a>.<br>Сайт, профили и полезные функции — в одном окне.</p>
